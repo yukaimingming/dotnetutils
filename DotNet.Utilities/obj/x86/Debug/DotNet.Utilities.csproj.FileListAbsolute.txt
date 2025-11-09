@@ -1,0 +1,14 @@
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\bin\x86\Debug\DotNet.Utilities.dll
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\bin\x86\Debug\DotNet.Utilities.pdb
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\bin\x86\Debug\Excel.dll
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\bin\x86\Debug\ICSharpCode.SharpZipLib.dll
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\bin\x86\Debug\itextsharp.dll
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\bin\x86\Debug\Microsoft.Office.Interop.Owc11.dll
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\bin\x86\Debug\OWC10Chart.dll
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\bin\x86\Debug\ADODB.dll
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\bin\x86\Debug\stdole.dll
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\obj\x86\Debug\DotNet.Utilities.csproj.AssemblyReference.cache
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\obj\x86\Debug\DotNet.Utilities.csproj.CoreCompileInputs.cache
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\obj\x86\Debug\DotNet.Utilities.csproj.CopyComplete
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\obj\x86\Debug\DotNet.Utilities.dll
+D:\客户源码--余开明\.NET源码\常用\DotNet_csharp_codes(jb51.net)\DotNet.Utilities\obj\x86\Debug\DotNet.Utilities.pdb
